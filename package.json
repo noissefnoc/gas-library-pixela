@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "biome check ."
   },
   "keywords": [],
   "author": "",
@@ -12,13 +15,10 @@
   "devDependencies": {
     "@google/clasp": "^3.4.1",
     "@types/google-apps-script": "^2.0.19",
-    "@types/node": "^24.19.5",
-    "eslint-config-prettier": "^10.2.0",
-    "prettier": "^3.10.3"
+    "@types/node": "^24.19.5"
   },
   "overrides": {
     "glob": "^15.0.21",
-    "minimatch": "^11.0.33",
     "zod": "^4.6.7"
   }
 }

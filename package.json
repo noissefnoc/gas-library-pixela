@@ -11,10 +11,10 @@
   "license": "ISC",
   "devDependencies": {
     "@google/clasp": "^3.4.1",
-    "@types/google-apps-script": "^2.0.14",
-    "@types/node": "^24.19.2",
-    "eslint-config-prettier": "^10.1.8",
-    "prettier": "^3.9.10"
+    "@types/google-apps-script": "^2.0.19",
+    "@types/node": "^24.19.5",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3"
   },
   "overrides": {
     "glob": "^15.0.21",
